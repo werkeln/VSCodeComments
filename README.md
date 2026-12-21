@@ -9,7 +9,7 @@ Comments are stored in sidecar JSON files next to your code, stay attached to th
 
 ## Install
 
-Margin Notes is not on the Marketplace. Download the `.vsix` from the latest [release](https://github.com/ThomasWCode/VSCodeComments/releases/latest), then install it:
+Margin Notes is not on the Marketplace. Download the `.vsix` from the latest [release](https://github.com/werkeln/VSCodeComments/releases/latest), then install it:
 
 ```bash
 code --install-extension margin-notes-0.1.1.vsix
